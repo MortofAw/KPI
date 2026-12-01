@@ -1,0 +1,5 @@
+int32[] data
+---
+int64 sum
+---
+uint32 processed_count
