@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>hotel_cleaning_smacc2</name>
+  <version>0.0.1</version>
+  <description>Hotel cleaning state machine using SMACC2</description>
+  <maintainer email="ubuntu@example.com">ubuntu</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>smacc2</depend>
+  <depend>cl_ros2_timer</depend>
+  
+  <depend>cl_keyboard</depend>
+  <depend>sr_event_countdown</depend>
+  
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

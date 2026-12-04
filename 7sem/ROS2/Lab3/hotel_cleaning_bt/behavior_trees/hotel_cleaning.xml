@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<root BTCPP_format="4" main_tree_to_execute="HotelCleaning">
+  <BehaviorTree ID="HotelCleaning">
+    <Sequence name="HotelCleaningSequence">
+
+      <CheckSupplies available="{supplies_available}"/>
+
+      <RetryUntilSuccessful num_attempts="3">
+        <CleanBed success_after="{cleaning_success_after}"/>
+      </RetryUntilSuccessful>
+
+      <ReplaceLinen/>
+
+      <SelectDuvet season="{season}"/>
+
+    </Sequence>
+  </BehaviorTree>
+</root>
